@@ -1,0 +1,4 @@
+[
+  "tests/test_evaluator.py::test_normalize_and_exact_match",
+  "tests/test_generator.py::test_dataset_has_images_and_questions"
+]
